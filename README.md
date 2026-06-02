@@ -14,4 +14,4 @@ Features:
 - Contact and engagement sections
 
 Live Demo:
-[GitHub Pages URL]
+https://hasnainkhan87.github.io/inamigos-website/
