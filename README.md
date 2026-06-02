@@ -1,2 +1,17 @@
-# inamigos-website
-Official website developed for InAmigos Foundation during my Web Development Internship. Built using HTML, CSS, and JavaScript with a responsive and user-friendly design.
+InAmigos Foundation Website
+
+A responsive website developed during my Web Development Internship at InAmigos Foundation.
+
+Tech Stack:
+- HTML5
+- CSS3
+- JavaScript
+
+Features:
+- Responsive design
+- Modern UI/UX
+- NGO information and initiatives
+- Contact and engagement sections
+
+Live Demo:
+[GitHub Pages URL]
