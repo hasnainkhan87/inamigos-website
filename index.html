@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InAmigos Foundation — Uniting Minds for Change</title>
+  <meta name="description" content="InAmigos Foundation is a Section 8 registered non-profit based in Chhattisgarh, India, working in education, women empowerment, environment, animal welfare, and community development." />
+  <meta property="og:title" content="InAmigos Foundation" />
+  <meta property="og:description" content="Uniting Minds for Change — InAmigos Foundation" />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo">
+        <img src="images/logo.png" alt="InAmigos Foundation" />
+      </a>
+      <nav class="navbar__links" id="navLinks">
+        <ul>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#impact" class="nav-link">Impact</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#cta" class="btn btn--primary nav-cta">Volunteer</a>
+      </nav>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" id="mobileClose">&times;</button>
+    <ul>
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+      <li><a href="#impact" class="mobile-nav-link">Impact</a></li>
+      <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      <li><a href="#cta" class="btn btn--primary mobile-nav-link">Become a Volunteer</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__slideshow" id="heroSlideshow">
+        <img src="images/hero1.png" alt="Children holding a Right to Education sign" class="hero__slide active" />
+        <img src="images/hero2.png" alt="Happy children from the community" class="hero__slide" />
+        <img src="images/hero3.png" alt="Smiling school children with books" class="hero__slide" />
+        <img src="images/hero4.png" alt="InAmigos food distribution" class="hero__slide" />
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <span class="hero__badge">Section 8 Registered Non-Profit</span>
+        <h1 class="hero__heading">
+          Uniting Minds<br />
+          <em>for Change.</em>
+        </h1>
+        <p class="hero__sub">
+          A grassroots movement in Chhattisgarh, India, working at the intersection of
+          education, environment, women empowerment, and animal welfare to build a more
+          compassionate society.
+        </p>
+        <div class="hero__actions">
+          <a href="#cta" class="btn btn--primary btn--lg">Become a Volunteer</a>
+          <a href="#projects" class="btn btn--ghost btn--lg">Explore Projects</a>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll-btn" aria-label="Scroll down">
+        <i class="fas fa-arrow-down"></i>
+      </a>
+      <!-- Slideshow dots -->
+      <div class="hero__dots" id="heroDots">
+        <button class="hero__dot active" data-index="0"></button>
+        <button class="hero__dot" data-index="1"></button>
+        <button class="hero__dot" data-index="2"></button>
+        <button class="hero__dot" data-index="3"></button>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about section" id="about">
+      <div class="container about__inner">
+        <div class="about__text reveal">
+          <span class="section-label">Who We Are</span>
+          <h2 class="section-heading">A Grassroots Movement for Real Impact</h2>
+          <p class="about__intro">
+            Founded on September 23, 2020 by <strong>Mr. Govind Shukla</strong>, InAmigos Foundation
+            is a Section 8 registered non-profit organization based in Chhattisgarh, India.
+            We believe that real, lasting change happens when communities come together with
+            purpose and compassion.
+          </p>
+
+          <div class="about__card">
+            <div class="about__card-bar about__card-bar--primary"></div>
+            <div class="about__card-body">
+              <h3><i class="fas fa-heart text-primary"></i> Our Mission</h3>
+              <p>
+                To create positive social impact through education, women empowerment,
+                environmental sustainability, animal welfare, food distribution, skill
+                development, and community support programs.
+              </p>
+            </div>
+          </div>
+
+          <div class="about__card">
+            <div class="about__card-bar about__card-bar--secondary"></div>
+            <div class="about__card-body">
+              <h3><i class="fas fa-users text-secondary"></i> Our Vision</h3>
+              <p>
+                To build a more inclusive, compassionate, sustainable, and empowered society
+                through collective action and community participation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__image-wrap reveal reveal--delay">
+          <div class="about__image-frame">
+            <img src="images/volunteering.png" alt="InAmigos volunteers" class="about__img" />
+            <div class="about__image-overlay">
+              <p class="about__founded">Founded in 2020</p>
+              <p class="about__location"><i class="fas fa-map-marker-alt"></i> Chhattisgarh, India</p>
+            </div>
+          </div>
+          <div class="about__founder-card">
+            <div class="about__founder-icon">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <div>
+              <p class="about__founder-name">Govind Shukla</p>
+              <p class="about__founder-title">Founder</p>
+            </div>
+            <p class="about__founder-quote">
+              "Small acts of kindness, multiplied by hundreds of minds, can transform a society."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Our Initiatives</span>
+          <h2 class="section-heading text-center">Six Pillars of Transformation</h2>
+        </div>
+
+        <div class="projects__grid">
+
+          <!-- SEVA -->
+          <article class="project-card reveal" data-color="red">
+            <div class="project-card__image">
+              <img src="images/food.png" alt="Project SEVA" />
+              <div class="project-card__overlay"></div>
+              <div class="project-card__icon">
+                <i class="fas fa-hands-helping"></i>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3>SEVA</h3>
+              <p>Food distribution, clothing distribution, and dedicated support for underprivileged communities.</p>
+              <div class="project-card__bar"></div>
+            </div>
+          </article>
+
+          <!-- BACHPANSHALA -->
+          <article class="project-card reveal" data-color="amber">
+            <div class="project-card__image">
+              <img src="images/education.png" alt="Project BACHPANSHALA" />
+              <div class="project-card__overlay"></div>
+              <div class="project-card__icon">
+                <i class="fas fa-book-open"></i>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3>BACHPANSHALA</h3>
+              <p>Education support, learning for underprivileged children, digital literacy and skill development.</p>
+              <div class="project-card__bar"></div>
+            </div>
+          </article>
+
+          <!-- JEEV -->
+          <article class="project-card reveal" data-color="orange">
+            <div class="project-card__image">
+              <img src="images/animals.png" alt="Project JEEV" />
+              <div class="project-card__overlay"></div>
+              <div class="project-card__icon">
+                <i class="fas fa-paw"></i>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3>JEEV</h3>
+              <p>Animal welfare, feeding stray animals, animal care, rescue and protection initiatives.</p>
+              <div class="project-card__bar"></div>
+            </div>
+          </article>
+
+          <!-- UDAAN -->
+          <article class="project-card reveal" data-color="purple">
+            <div class="project-card__image">
+              <img src="images/women.png" alt="Project UDAAN" />
+              <div class="project-card__overlay"></div>
+              <div class="project-card__icon">
+                <i class="fas fa-female"></i>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3>UDAAN</h3>
+              <p>Women empowerment, skill development, and financial independence initiatives.</p>
+              <div class="project-card__bar"></div>
+            </div>
+          </article>
+
+          <!-- PRAKRITI -->
+          <article class="project-card reveal" data-color="green">
+            <div class="project-card__image">
+              <img src="images/environment.png" alt="Project PRAKRITI" />
+              <div class="project-card__overlay"></div>
+              <div class="project-card__icon">
+                <i class="fas fa-leaf"></i>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3>PRAKRITI</h3>
+              <p>Environmental conservation, tree plantation drives, and sustainability awareness.</p>
+              <div class="project-card__bar"></div>
+            </div>
+          </article>
+
+          <!-- VIKAS -->
+          <article class="project-card reveal" data-color="blue">
+            <div class="project-card__image">
+              <img src="images/skill.png" alt="Project VIKAS" />
+              <div class="project-card__overlay"></div>
+              <div class="project-card__icon">
+                <i class="fas fa-briefcase"></i>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3>VIKAS</h3>
+              <p>Skill development, internship opportunities, and employability enhancement programs.</p>
+              <div class="project-card__bar"></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== IMPACT SECTION ===== -->
+    <section class="impact" id="impact">
+      <div class="impact__bg-circle impact__bg-circle--top"></div>
+      <div class="impact__bg-circle impact__bg-circle--bottom"></div>
+      <div class="container impact__inner">
+        <div class="section-header reveal">
+          <span class="section-label section-label--light">Our Reach</span>
+          <h2 class="section-heading section-heading--light text-center">Impact by the Numbers</h2>
+        </div>
+
+        <div class="impact__grid">
+          <div class="impact__stat reveal">
+            <span class="impact__number" data-target="50000" data-suffix="+">0</span>
+            <span class="impact__label">Beneficiaries</span>
+          </div>
+          <div class="impact__stat reveal">
+            <span class="impact__number" data-target="200" data-suffix="+">0</span>
+            <span class="impact__label">Active Volunteers</span>
+          </div>
+          <div class="impact__stat reveal">
+            <span class="impact__number" data-target="30000" data-suffix="+">0</span>
+            <span class="impact__label">Interns Trained</span>
+          </div>
+          <div class="impact__stat reveal">
+            <span class="impact__number" data-target="20000" data-suffix="+">0</span>
+            <span class="impact__label">Saplings Planted</span>
+          </div>
+        </div>
+
+        <div class="impact__note reveal">
+          <i class="fas fa-map-marker-alt"></i>
+          Operating across multiple Indian states
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Moments of Change</span>
+          <h2 class="section-heading text-center">Action in Focus</h2>
+        </div>
+
+        <div class="gallery__grid">
+          <div class="gallery__item gallery__item--large reveal">
+            <img src="images/volunteering.png" alt="Volunteering in India" />
+            <div class="gallery__caption">Volunteering in India</div>
+          </div>
+          <div class="gallery__item reveal">
+            <img src="images/education.png" alt="Children's education" />
+            <div class="gallery__caption">Children's Education</div>
+          </div>
+          <div class="gallery__item reveal">
+            <img src="images/food.png" alt="Food distribution" />
+            <div class="gallery__caption">Food Distribution</div>
+          </div>
+          <div class="gallery__item gallery__item--tall reveal">
+            <img src="images/women.png" alt="Women empowerment" />
+            <div class="gallery__caption">Women Empowerment</div>
+          </div>
+          <div class="gallery__item reveal">
+            <img src="images/environment.png" alt="Tree plantation" />
+            <div class="gallery__caption">Tree Plantation Drive</div>
+          </div>
+          <div class="gallery__item reveal">
+            <img src="images/animals.png" alt="Animal care" />
+            <div class="gallery__caption">Animal Care</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CALL TO ACTION SECTION ===== -->
+    <section class="cta section" id="cta">
+      <div class="container cta__inner reveal">
+        <i class="fas fa-heart cta__icon"></i>
+        <h2 class="section-heading text-center">Become a Part of the Change</h2>
+        <p class="cta__sub">
+          Whether you want to offer your time, skills, or resources, there's a place for you
+          at InAmigos Foundation. Join our grassroots movement today.
+        </p>
+        <div class="cta__actions">
+          <a href="mailto:inamigosfoundation@gmail.com" class="btn btn--primary btn--lg">Volunteer Now</a>
+          <a href="https://inamigosfoundation.org.in/" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--lg">Support Our Mission</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact section" id="contact">
+      <div class="container contact__inner">
+
+        <div class="contact__info reveal">
+          <span class="section-label">Get in Touch</span>
+          <h2 class="section-heading">We'd Love to Hear From You</h2>
+          <p class="contact__desc">
+            Whether you want to volunteer, partner with us, or simply learn more about our work —
+            drop us a message and we'll get back to you soon.
+          </p>
+
+          <ul class="contact__details">
+            <li>
+              <div class="contact__detail-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <strong>Our Office</strong>
+                <span>Ward No. 5, Sipat Ujwal Nagar, Bilaspur, CG 495555</span>
+              </div>
+            </li>
+            <li>
+              <div class="contact__detail-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <strong>Email Us</strong>
+                <a href="mailto:inamigosfoundation@gmail.com">inamigosfoundation@gmail.com</a>
+              </div>
+            </li>
+            <li>
+              <div class="contact__detail-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>
+                <strong>Call Us</strong>
+                <a href="tel:+916267309902">+91 626 730 9902</a>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contact__socials">
+            <a href="https://www.instagram.com/inamigos/" target="_blank" rel="noopener noreferrer" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/inamigos.inamigos" target="_blank" rel="noopener noreferrer" class="social-btn" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://x.com/InamigosF" target="_blank" rel="noopener noreferrer" class="social-btn" title="X"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://inamigosfoundation.org.in/" target="_blank" rel="noopener noreferrer" class="social-btn" title="Website"><i class="fas fa-globe"></i></a>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap reveal reveal--delay">
+          <form class="contact__form" id="contactForm" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Full Name <span class="required">*</span></label>
+                <div class="input-wrap">
+                  <i class="fas fa-user"></i>
+                  <input type="text" id="contactName" name="name" placeholder="Your full name" autocomplete="name" />
+                </div>
+                <span class="form-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email Address <span class="required">*</span></label>
+                <div class="input-wrap">
+                  <i class="fas fa-envelope"></i>
+                  <input type="email" id="contactEmail" name="email" placeholder="your@email.com" autocomplete="email" />
+                </div>
+                <span class="form-error" id="emailError"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <div class="input-wrap">
+                <i class="fas fa-tag"></i>
+                <input type="text" id="contactSubject" name="subject" placeholder="How can we help?" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Message <span class="required">*</span></label>
+              <div class="input-wrap input-wrap--textarea">
+                <i class="fas fa-comment-dots"></i>
+                <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us about yourself or your query…"></textarea>
+              </div>
+              <span class="form-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg contact__submit" id="contactSubmit">
+              <span class="submit-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span class="submit-loading" style="display:none"><i class="fas fa-spinner fa-spin"></i> Sending…</span>
+            </button>
+
+          </form>
+
+          <!-- Success State -->
+          <div class="contact__success" id="contactSuccess" style="display:none">
+            <div class="success-icon"><i class="fas fa-check"></i></div>
+            <h3>Message Sent!</h3>
+            <p>Thank you for reaching out. Your email client will open now — we'll reply as soon as possible.</p>
+            <button class="btn btn--outline" id="contactReset">Send Another Message</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#">
+          <img src="images/logo.png" alt="InAmigos Foundation" class="footer__logo" />
+        </a>
+        <p class="footer__tagline">
+          Uniting Minds for Change. A Section 8 registered non-profit working towards a more
+          inclusive, compassionate, and sustainable society.
+        </p>
+        <div class="footer__socials">
+          <a href="https://inamigosfoundation.org.in/" target="_blank" rel="noopener noreferrer" title="Website" class="social-btn">
+            <i class="fas fa-globe"></i>
+          </a>
+          <a href="https://www.instagram.com/inamigos/" target="_blank" rel="noopener noreferrer" title="Instagram" class="social-btn">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.facebook.com/inamigos.inamigos" target="_blank" rel="noopener noreferrer" title="Facebook" class="social-btn">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://x.com/InamigosF" target="_blank" rel="noopener noreferrer" title="X (Twitter)" class="social-btn">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#projects">Our Projects</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__contact">
+        <h4>Contact Us</h4>
+        <ul>
+          <li>
+            <i class="fas fa-map-marker-alt"></i>
+            <span>
+              Ward No. 5, Gram Post,<br />
+              Sipat Ujwal Nagar,<br />
+              Bilaspur, Chhattisgarh<br />
+              Pin-Code: 495555
+            </span>
+          </li>
+          <li>
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:inamigosfoundation@gmail.com">inamigosfoundation@gmail.com</a>
+          </li>
+          <li>
+            <i class="fas fa-phone"></i>
+            <a href="tel:+916267309902">+91 626 730 9902</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2024 InAmigos Foundation. All rights reserved.</p>
+        <p>Founded September 23, 2020</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
